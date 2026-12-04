@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Café Andino</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-interna">
+      <a class="marca" href="../index.html">☕ Café Andino</a>
+      <nav class="menu" aria-label="Menú principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="proceso.html">Proceso</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenido">
+    <h1 class="titulo-seccion">Contáctanos</h1>
+    <p class="subtitulo">Escríbenos para hacer un pedido, pedir una cotización o resolver tus dudas.</p>
+
+    <form class="formulario" id="form-contacto" novalidate>
+      <div class="campo">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej.: Ana Pérez" required>
+      </div>
+      <div class="campo">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" required>
+      </div>
+      <div class="campo">
+        <label for="asunto">Asunto</label>
+        <select id="asunto" name="asunto" required>
+          <option value="">Selecciona una opción</option>
+          <option>Hacer un pedido</option>
+          <option>Cotización por mayor</option>
+          <option>Consulta general</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea>
+      </div>
+      <button type="submit" class="boton-cafe">Enviar mensaje</button>
+    </form>
+  </main>
+
+  <footer class="pie">
+    <p>© 2026 Café Andino · Proyecto del grupo · ISIL – Diseño y Desarrollo Web (NRC 4597.202620)</p>
+  </footer>
+  <!-- Plugin jQuery/JS: SweetAlert2 para las ventanas de aviso (CDN) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.10.8/dist/sweetalert2.all.min.js"></script>
+  <script src="../js/contacto.js"></script>
+</body>
+</html>
