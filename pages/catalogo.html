@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | Café Andino</title>
+  <!-- Bootstrap 5.3: SOLO en esta página y ANTES del CSS propio -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body class="pagina-bs">
+  <header class="cabecera">
+    <div class="cabecera-interna">
+      <a class="marca" href="../index.html">☕ Café Andino</a>
+      <nav class="menu" aria-label="Menú principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="proceso.html">Proceso</a></li>
+        <li><a href="catalogo.html" class="activo">Catálogo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenido">
+    <h1 class="titulo-seccion">Catálogo de café</h1>
+    <p class="subtitulo">Elige el tueste que más te guste. Esta página está maquetada con Bootstrap 5.3.</p>
+
+    <!-- Cuadrícula responsive: row + col-* con breakpoints -->
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="../media/bolsa-claro.svg" class="card-img-top" alt="Bolsa de café tueste claro">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">Tueste claro</h2>
+            <p class="card-text">Notas florales y cítricas, acidez brillante y cuerpo ligero. Ideal para métodos filtrados.</p>
+            <a href="contacto.html" class="btn btn-primary mt-auto">Pedir este café</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="../media/bolsa-medio.svg" class="card-img-top" alt="Bolsa de café tueste medio">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">Tueste medio</h2>
+            <p class="card-text">Equilibrio entre dulzor, acidez y cuerpo, con notas a caramelo y frutos secos. Muy versátil.</p>
+            <a href="contacto.html" class="btn btn-primary mt-auto">Pedir este café</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="../media/bolsa-oscuro.svg" class="card-img-top" alt="Bolsa de café tueste oscuro">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">Tueste oscuro</h2>
+            <p class="card-text">Cuerpo intenso, notas a chocolate amargo y tostado. Perfecto para espresso y café con leche.</p>
+            <a href="contacto.html" class="btn btn-primary mt-auto">Pedir este café</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="mt-5 mb-3">Presentaciones y precios</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-hover align-middle">
+        <thead>
+          <tr><th scope="col">Presentación</th><th scope="col">Tueste</th><th scope="col">Molienda</th><th scope="col">Precio (S/)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>250 g</td><td>Claro, medio u oscuro</td><td>Grano o molido</td><td>25.00</td></tr>
+          <tr><td>500 g</td><td>Claro, medio u oscuro</td><td>Grano o molido</td><td>46.00</td></tr>
+          <tr><td>1 kg</td><td>Claro, medio u oscuro</td><td>Grano o molido</td><td>85.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small text-muted">Precios referenciales; confirmar al momento del pedido.</p>
+
+    <h2 class="mt-5 mb-3">Botones de pedido</h2>
+    <div class="d-flex flex-wrap gap-2 mb-3">
+      <button type="button" class="btn btn-primary">Principal</button>
+      <button type="button" class="btn btn-outline-primary">Outline</button>
+      <button type="button" class="btn btn-primary" disabled>Agotado (desactivado)</button>
+    </div>
+    <div class="btn-group" role="group" aria-label="Elegir molienda">
+      <button type="button" class="btn btn-outline-primary">En grano</button>
+      <button type="button" class="btn btn-outline-primary">Molido fino</button>
+      <button type="button" class="btn btn-outline-primary">Molido grueso</button>
+    </div>
+
+    <h2 class="mt-5 mb-3">Preguntas frecuentes</h2>
+    <div class="accordion" id="faq">
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">¿Hacen entregas a domicilio?</button>
+        </h3>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+          <div class="accordion-body">Sí, coordinamos la entrega a domicilio al confirmar tu pedido por el formulario de contacto.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Cuánto dura el café una vez abierto?</button>
+        </h3>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq">
+          <div class="accordion-body">Se recomienda consumirlo en 3 o 4 semanas y guardarlo en un recipiente hermético, lejos del calor y de la luz.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>© 2026 Café Andino · Proyecto del grupo · ISIL – Diseño y Desarrollo Web (NRC 4597.202620)</p>
+  </footer>
+  <!-- Bootstrap JS (bundle) al final del body: necesario para el acordeón -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
