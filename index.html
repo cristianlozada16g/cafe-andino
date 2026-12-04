@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Café Andino</title>
+  <!-- CSS del plugin bxSlider (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-interna">
+      <a class="marca" href="index.html">☕ Café Andino</a>
+      <nav class="menu" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="pages/proceso.html">Proceso</a></li>
+        <li><a href="pages/catalogo.html">Catálogo</a></li>
+        <li><a href="pages/contacto.html">Contacto</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Slider de la portada (plugin jQuery: bxSlider) -->
+  <section class="portada-slider" aria-label="Galería de la portada">
+    <ul class="slider-portada">
+      <li>
+        <img src="media/hero-cafetal.svg" alt="Cafetal en las montañas">
+        <div class="slider-texto"><h2>Del cafetal a tu taza</h2><p>Café de altura cultivado y cosechado a mano.</p></div>
+      </li>
+      <li>
+        <img src="media/hero-secado.svg" alt="Café secándose al sol">
+        <div class="slider-texto"><h2>Secado al sol</h2><p>Un proceso lento que realza el sabor.</p></div>
+      </li>
+      <li>
+        <img src="media/hero-taza.svg" alt="Taza de café recién preparado">
+        <div class="slider-texto"><h2>Tueste artesanal</h2><p>Aroma y cuerpo en cada tueste.</p></div>
+      </li>
+    </ul>
+  </section>
+
+  <main class="contenido">
+    <h1 class="titulo-seccion">Bienvenido a Café Andino</h1>
+    <p class="subtitulo">Somos un emprendimiento que lleva el café de las zonas cafetaleras del Perú a tu mesa, cuidando cada etapa: cosecha, secado y tostado.</p>
+
+    <section class="destacados" aria-label="Qué ofrecemos">
+      <article class="destacado">
+        <h3>Cosecha selectiva</h3>
+        <p>Recogemos solo las cerezas maduras para asegurar dulzor y calidad.</p>
+      </article>
+      <article class="destacado">
+        <h3>Secado y tostado cuidado</h3>
+        <p>Controlamos el secado y el tueste para cada perfil de sabor.</p>
+      </article>
+      <article class="destacado">
+        <h3>Directo al consumidor</h3>
+        <p>Pedidos por presentaciones de 250 g, 500 g y 1 kg con entrega a domicilio.</p>
+      </article>
+    </section>
+
+    <p style="text-align:center; margin-top:2rem;">
+      <a class="boton-cafe" href="pages/catalogo.html">Ver catálogo</a>
+    </p>
+  </main>
+
+  <footer class="pie">
+    <p>© 2026 Café Andino · Proyecto del grupo · ISIL – Diseño y Desarrollo Web (NRC 4597.202620)</p>
+  </footer>
+  <!-- 1) jQuery primero, 2) el plugin, 3) nuestro JS que lo activa -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+  <script src="js/portada.js"></script>
+</body>
+</html>
