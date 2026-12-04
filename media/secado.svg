@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Café secándose al sol">
+<rect width="600" height="400" fill="#cfe7f5"/>
+<circle cx="500" cy="70" r="40" fill="#f6c453"/>
+<rect y="220" width="600" height="180" fill="#c9a679"/>
+<rect x="60" y="250" width="480" height="90" rx="8" fill="#8a5a3b"/>
+<g fill="#d9a25c"><ellipse cx="100" cy="280" rx="9" ry="6"/><ellipse cx="150" cy="300" rx="9" ry="6"/><ellipse cx="200" cy="278" rx="9" ry="6"/><ellipse cx="250" cy="305" rx="9" ry="6"/><ellipse cx="300" cy="282" rx="9" ry="6"/><ellipse cx="350" cy="302" rx="9" ry="6"/><ellipse cx="400" cy="280" rx="9" ry="6"/><ellipse cx="450" cy="300" rx="9" ry="6"/><ellipse cx="500" cy="283" rx="9" ry="6"/><ellipse cx="125" cy="320" rx="9" ry="6"/><ellipse cx="225" cy="324" rx="9" ry="6"/><ellipse cx="325" cy="322" rx="9" ry="6"/><ellipse cx="425" cy="324" rx="9" ry="6"/></g>
+<path d="M100 250 L300 215 L500 250" fill="none" stroke="#5b3a29" stroke-width="6"/>
+</svg>

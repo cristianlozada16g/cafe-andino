@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Bolsa de café tueste claro">
+<rect width="600" height="400" fill="#f6efe6"/>
+<path d="M210 70 H390 L420 120 V350 Q420 365 405 365 H195 Q180 365 180 350 V120Z" fill="#b8803f"/>
+<path d="M210 70 H390 L400 92 H200Z" fill="#00000022"/>
+<rect x="215" y="170" width="170" height="120" rx="8" fill="#f6efe6"/>
+<circle cx="300" cy="208" r="22" fill="#b8803f"/>
+<text x="300" y="262" font-family="Georgia, serif" font-size="22" text-anchor="middle" fill="#3b2314">TUESTE CLARO</text>
+</svg>

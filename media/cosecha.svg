@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Cosecha de cerezas de café">
+<rect width="600" height="400" fill="#e9f1df"/>
+<path d="M0 330 Q150 280 300 320 T600 310 V400 H0Z" fill="#6f9a63"/>
+<path d="M60 40 Q220 120 330 90 T560 150" fill="none" stroke="#5b3a29" stroke-width="10" stroke-linecap="round"/>
+<g fill="#2f6b3f"><ellipse cx="140" cy="90" rx="42" ry="18" transform="rotate(-20 140 90)"/><ellipse cx="270" cy="120" rx="42" ry="18" transform="rotate(15 270 120)"/><ellipse cx="410" cy="110" rx="42" ry="18" transform="rotate(-15 410 110)"/><ellipse cx="500" cy="150" rx="42" ry="18" transform="rotate(20 500 150)"/></g>
+<g fill="#b3261e"><circle cx="190" cy="125" r="17"/><circle cx="215" cy="145" r="17"/><circle cx="330" cy="130" r="17"/><circle cx="355" cy="150" r="17"/><circle cx="450" cy="150" r="17"/></g>
+<path d="M200 270 H400 L380 360 H220Z" fill="#c8a27a"/><path d="M200 270 H400" stroke="#8a6a45" stroke-width="10"/>
+<g fill="#b3261e"><circle cx="250" cy="262" r="15"/><circle cx="290" cy="256" r="15"/><circle cx="330" cy="262" r="15"/><circle cx="370" cy="258" r="15"/></g>
+</svg>
